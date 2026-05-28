@@ -71,9 +71,9 @@ passport.serializeUser(User.serializeUser());
 passport.deserializeUser(User.deserializeUser());
 
 
-// app.get('/', (req, res)=> {
-//     res.send('Hi, i am root');
-// });
+app.get('/', (req, res) => {
+    res.redirect('/listings');
+});
 
 
 
