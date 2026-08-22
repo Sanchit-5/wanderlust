@@ -37,6 +37,78 @@
         display: flex;
         align-items: center;
     }
+
+    @media (max-width: 767.98px) {
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+        min-height: 5rem;
+    }
+
+    .navbar-collapse {
+        padding: 1rem 0;
+    }
+
+    .navbar-collapse .navbar-nav {
+        margin-left: 0 !important;
+    }
+
+    .navbar-collapse form {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin: 0.5rem 0;
+        gap: 0.5rem;
+    }
+
+    .search-input {
+        width: 100% !important;
+        margin-right: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .search-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+
+    /* Categories / Filters */
+    #filters {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem 0.5rem;
+    }
+
+    .filter {
+        margin: 0;
+        min-width: 0;
+    }
+
+    .filter p {
+        margin: 0.25rem 0 0;
+    }
+
+
+    /* Tax Toggle */
+    .tax-toggle {
+        grid-column: 1 / -1;
+        justify-self: center;
+        margin-left: 0;
+        margin-bottom: 1.5rem;
+    }
+}
+
+
+/* Small mobile phones */
+@media (max-width: 400px) {
+
+    #filters {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
 </style>
 
 <body>
