@@ -4,12 +4,12 @@
   <div class="row">
 
     <!-- Heading -->
-    <div class="col-8 offset-3 mt-3">
+    <div class="col-12 col-md-8 offset-0 offset-md-3 mt-3">
       <h3><%= listing.title %></h3>
     </div>
 
     <!-- Card Section -->
-    <div class="col-6 offset-3">
+    <div class="col-12 col-md-6 offset-0 offset-md-3">
       <div class="card show-card listing-card">
         <img src="<%= listing.image.url %>" class="card-img-top show-img" alt="listing_image">
 
@@ -25,7 +25,7 @@
 
     <!-- Buttons -->
      <% if(currUser && listing.owner._id.equals(currUser._id)) { %>
-    <div class="col-6 offset-3 btns mb-3">
+    <div class="col-12 col-md-6 offset-0 offset-md-3 btns mb-3">
       <a href="/listings/<%= listing._id %>/edit" class="btn btn-dark btn-edit">
         Edit
       </a>
@@ -38,7 +38,7 @@
   </div>
   
 
-  <div class="col-8 offset-3 mb-3">
+  <div class="col-12 col-md-8 offset-0 offset-md-3 mb-3">
     
     <% if(currUser) { %>
       <hr>
@@ -78,7 +78,7 @@
 
       <p><b>All reviews</b></p>
       <%for(review of listing.reviews) { %>
-        <div class="card col-5 ms-3 mb-3">
+        <div class="card review-card mb-3">
          <div class="card-body">
             <h5 class="card-title">@<%=review.author.username%></h5>
             <p class="starability-result card-text" data-rating="<%= review.rating %>"></p>
